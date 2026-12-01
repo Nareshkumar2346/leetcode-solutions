@@ -1,17 +1,33 @@
 class Solution {
     public boolean validMountainArray(int[] arr) {
-        int n = arr.length;
-        if (n < 3) return false;
-        int i = 0;
-        while (i + 1 < n && arr[i] < arr[i + 1]) {
-            i++;
+        int n=arr.length;
+        Boolean ans=false;
+        if(n<3)  ans=false;
+        int l=0, r= n-1;
+        int max=Integer.MIN_VALUE;
+       
+        for(int i=0;i<n;i++){
+            if( arr[i]>max) max=arr[i];
         }
-        if (i == 0 || i == n - 1) {
-            return false;
+        int res=0;
+        for(int i=0;i<n;i++){
+            if(arr[i]==max) res= i;
         }
-        while (i + 1 < n && arr[i] > arr[i + 1]) {
-            i++;
+
+        while (l<=r && n>2 && res !=n-1 && res!=0){
+            if(l==r) {
+                ans=true;
+                break;
+            }
+            else if(arr[l]<arr[l+1]) l++;
+            else if(arr[r]<arr[r-1]) r--;
+             
+            else {
+                ans=false;
+                break;
+            }
         }
-        return i == n - 1;
+        return ans;
+        
     }
 }
