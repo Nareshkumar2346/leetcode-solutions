@@ -53,6 +53,7 @@
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Nareshkumar2346/leetcode-solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0523-continuous-subarray-sum](https://github.com/Nareshkumar2346/leetcode-solutions/tree/master/0523-continuous-subarray-sum) |
 | [0713-subarray-product-less-than-k](https://github.com/Nareshkumar2346/leetcode-solutions/tree/master/0713-subarray-product-less-than-k) |
+| [0845-longest-mountain-in-array](https://github.com/Nareshkumar2346/leetcode-solutions/tree/master/0845-longest-mountain-in-array) |
 | [0941-valid-mountain-array](https://github.com/Nareshkumar2346/leetcode-solutions/tree/master/0941-valid-mountain-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Nareshkumar2346/leetcode-solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Nareshkumar2346/leetcode-solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -118,6 +119,7 @@
 | [0344-reverse-string](https://github.com/Nareshkumar2346/leetcode-solutions/tree/master/0344-reverse-string) |
 | [0541-reverse-string-ii](https://github.com/Nareshkumar2346/leetcode-solutions/tree/master/0541-reverse-string-ii) |
 | [0647-palindromic-substrings](https://github.com/Nareshkumar2346/leetcode-solutions/tree/master/0647-palindromic-substrings) |
+| [0845-longest-mountain-in-array](https://github.com/Nareshkumar2346/leetcode-solutions/tree/master/0845-longest-mountain-in-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -160,6 +162,7 @@
 | [0118-pascals-triangle](https://github.com/Nareshkumar2346/leetcode-solutions/tree/master/0118-pascals-triangle) |
 | [0338-counting-bits](https://github.com/Nareshkumar2346/leetcode-solutions/tree/master/0338-counting-bits) |
 | [0647-palindromic-substrings](https://github.com/Nareshkumar2346/leetcode-solutions/tree/master/0647-palindromic-substrings) |
+| [0845-longest-mountain-in-array](https://github.com/Nareshkumar2346/leetcode-solutions/tree/master/0845-longest-mountain-in-array) |
 ## Matrix
 |  |
 | ------- |
@@ -235,5 +238,6 @@
 ## Enumeration
 |  |
 | ------- |
+| [0845-longest-mountain-in-array](https://github.com/Nareshkumar2346/leetcode-solutions/tree/master/0845-longest-mountain-in-array) |
 | [2951-find-the-peaks](https://github.com/Nareshkumar2346/leetcode-solutions/tree/master/2951-find-the-peaks) |
 <!---LeetCode Topics End-->
