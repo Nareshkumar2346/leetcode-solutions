@@ -85,6 +85,7 @@
 | [0001-two-sum](https://github.com/Nareshkumar2346/leetcode-solutions/tree/master/0001-two-sum) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Nareshkumar2346/leetcode-solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0217-contains-duplicate](https://github.com/Nareshkumar2346/leetcode-solutions/tree/master/0217-contains-duplicate) |
+| [0383-ransom-note](https://github.com/Nareshkumar2346/leetcode-solutions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Nareshkumar2346/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Nareshkumar2346/leetcode-solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0523-continuous-subarray-sum](https://github.com/Nareshkumar2346/leetcode-solutions/tree/master/0523-continuous-subarray-sum) |
@@ -100,6 +101,7 @@
 | [0005-longest-palindromic-substring](https://github.com/Nareshkumar2346/leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
 | [0008-string-to-integer-atoi](https://github.com/Nareshkumar2346/leetcode-solutions/tree/master/0008-string-to-integer-atoi) |
 | [0344-reverse-string](https://github.com/Nareshkumar2346/leetcode-solutions/tree/master/0344-reverse-string) |
+| [0383-ransom-note](https://github.com/Nareshkumar2346/leetcode-solutions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Nareshkumar2346/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0521-longest-uncommon-subsequence-i](https://github.com/Nareshkumar2346/leetcode-solutions/tree/master/0521-longest-uncommon-subsequence-i) |
 | [0541-reverse-string-ii](https://github.com/Nareshkumar2346/leetcode-solutions/tree/master/0541-reverse-string-ii) |
@@ -113,6 +115,7 @@
 ## Counting
 |  |
 | ------- |
+| [0383-ransom-note](https://github.com/Nareshkumar2346/leetcode-solutions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Nareshkumar2346/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/Nareshkumar2346/leetcode-solutions/tree/master/2085-count-common-words-with-one-occurrence) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Nareshkumar2346/leetcode-solutions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
